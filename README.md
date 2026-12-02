@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=3EC6D6&center=true&vCenter=true&width=600&lines=Aspiring+SOC+Analyst;Path%3A+Blue+Team+%E2%86%92+SOC+%E2%86%92+Cloud+Security;Learning+by+doing%2C+one+lab+at+a+time" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=3EC6D6&center=true&vCenter=true&width=600&lines=SOC+Analyst+in+Training;Path%3A+SOC+%E2%86%92+Cloud+Security;Learning+by+doing%2C+one+lab+at+a+time" alt="Typing SVG">
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 ```text
 name      : Elena Lucero
 location  : Basel area
-path      : Blue Team → SOC → Cloud Security
+path      : SOC → Cloud Security
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3EC6D6,100:0D1117&height=2" width="100%" alt="">
@@ -30,7 +30,7 @@ path      : Blue Team → SOC → Cloud Security
     <td align="center" width="600">
       <sub><code>WEBSITE</code></sub>
       <h3>Cybersecurity Portfolio</h3>
-      <p>All my labs and projects, built and documented by me.</p>
+      <p>My hands-on labs, cybersecurity projects and technical documentation.</p>
       <a href="https://elena-lucero.github.io/"><b>Visit my portfolio →</b></a>
     </td>
   </tr>
@@ -47,6 +47,7 @@ ca   Catalan    advanced
 en   English    intermediate
 de   German     learning
 ```
+
 <br>
 
 <p align="center">
