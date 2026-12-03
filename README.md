@@ -1,9 +1,10 @@
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3EC6D6,100:0D1117&height=200&section=header&text=Elena%20Lucero&fontSize=56&fontColor=F0F6FC&fontAlignY=36&desc=Cybersecurity%20%C2%B7%20Blue%20Team&descSize=18&descAlignY=58&descColor=F0F6FC" width="100%" alt="Elena Lucero · Cybersecurity · Blue Team">
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=3EC6D6&center=true&vCenter=true&width=600&lines=SOC+Analyst+in+Training;Path%3A+SOC+%E2%86%92+Cloud+Security;Learning+by+doing%2C+one+lab+at+a+time" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=3EC6D6&center=true&vCenter=true&width=600&lines=SOC+Analyst+in+Training;Path%3A+SOC+%E2%86%92+OT%2FICS+%E2%86%92+Maritime+Cybersecurity;Learning+by+doing%2C+one+lab+at+a+time" alt="Typing SVG">
 </p>
 
 <p align="center">
@@ -18,7 +19,7 @@
 ```text
 name      : Elena Lucero
 location  : Basel area
-path      : SOC → Cloud Security
+path      : SOC → OT/ICS → Maritime Cybersecurity
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3EC6D6,100:0D1117&height=2" width="100%" alt="">
@@ -57,3 +58,4 @@ de   German     learning
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:3EC6D6&height=110&section=footer" width="100%" alt="footer">
 </p>
+
